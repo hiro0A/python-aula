@@ -8,4 +8,9 @@ pessoas.append(pessoa1)
 pessoas.append(pessoa2)
 pessoas.append(pessoa3)
 
-print(pessoas)
+#1. Qual é o nome da primeira pessoa?
+print(pessoas[0]["nome"])
+#2. Qual é o cargo de Carlos?
+print(pessoas[1]["profissao"])
+#3. Qual é a idade de Bia?
+print(pessoas[2]["idade"])
