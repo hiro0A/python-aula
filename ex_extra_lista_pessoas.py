@@ -14,3 +14,4 @@ print(pessoas[0]["nome"])
 print(pessoas[1]["profissao"])
 #3. Qual é a idade de Bia?
 print(pessoas[2]["idade"])
+
